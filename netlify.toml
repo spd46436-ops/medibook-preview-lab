@@ -1,0 +1,6 @@
+[build]
+  publish = "MediBook-preview-webhook/public"
+
+[functions]
+  directory = "MediBook-preview-webhook/netlify/functions"
+  node_bundler = "esbuild"
